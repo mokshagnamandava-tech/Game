@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+  >
+
+  <title>Stack Game</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- START SCREEN -->
+  <div id="instructions">
+
+    <div class="content">
+
+      <h2>Stack Game</h2>
+
+      <p>
+        Stack the blocks on top of each other.
+      </p>
+
+      <p>
+        Tap the screen, click the mouse,
+        or press Space when the moving block
+        is above the stack.
+      </p>
+
+      <p>
+        Try to reach the blue blocks!
+      </p>
+
+      <button id="startBtn" type="button">
+        START GAME
+      </button>
+
+    </div>
+
+  </div>
+
+
+  <!-- GAME OVER SCREEN -->
+  <div id="results">
+
+    <div class="content">
+
+      <h2>Game Over</h2>
+
+      <p>
+        You missed the block!
+      </p>
+
+      <button id="restartBtn" type="button">
+        RESTART
+      </button>
+
+    </div>
+
+  </div>
+
+
+  <!-- SCORE -->
+  <div id="score">
+    0
+  </div>
+
+
+  <!-- THREE.JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r124/three.min.js"></script>
+
+  <!-- CANNON.JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/cannon.js/0.6.2/cannon.min.js"></script>
+
+  <!-- GAME -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>

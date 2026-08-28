@@ -1,0 +1,233 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@900&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+
+  width: 100%;
+  height: 100%;
+
+  overflow: hidden;
+
+  background: #000;
+
+  overscroll-behavior: none;
+}
+
+body {
+  color: white;
+
+  font-family:
+    "Segoe UI",
+    Tahoma,
+    Geneva,
+    Verdana,
+    sans-serif;
+
+  user-select: none;
+  -webkit-user-select: none;
+
+  -webkit-touch-callout: none;
+
+  touch-action: none;
+}
+
+
+/* GAME CANVAS */
+
+canvas {
+  position: fixed;
+
+  top: 0;
+  left: 0;
+
+  width: 100vw;
+  height: 100vh;
+
+  display: block;
+
+  z-index: 1;
+
+  touch-action: none;
+
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+
+/* START SCREEN */
+
+#instructions {
+  position: fixed;
+
+  top: 0;
+  left: 0;
+
+  width: 100vw;
+  height: 100vh;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(20, 20, 20, 0.75);
+
+  z-index: 100;
+
+  touch-action: none;
+}
+
+
+/* GAME OVER SCREEN */
+
+#results {
+  position: fixed;
+
+  top: 0;
+  left: 0;
+
+  width: 100vw;
+  height: 100vh;
+
+  display: none;
+
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(20, 20, 20, 0.75);
+
+  z-index: 100;
+
+  touch-action: none;
+}
+
+
+/* CONTENT */
+
+.content {
+  width: 85%;
+  max-width: 380px;
+
+  padding: 30px;
+
+  text-align: center;
+
+  border-radius: 20px;
+
+  background: rgba(0, 0, 0, 0.85);
+}
+
+
+/* HEADING */
+
+h2 {
+  margin-top: 0;
+
+  font-family: "Montserrat", sans-serif;
+
+  font-size: 28px;
+}
+
+
+/* TEXT */
+
+p {
+  font-size: 16px;
+
+  line-height: 1.5;
+}
+
+
+/* SCORE */
+
+#score {
+  position: fixed;
+
+  top: 20px;
+  right: 25px;
+
+  color: white;
+
+  font-size: 3em;
+
+  font-weight: bold;
+
+  z-index: 50;
+
+  pointer-events: none;
+}
+
+
+/* BUTTON */
+
+button {
+  display: inline-block;
+
+  padding: 14px 28px;
+
+  margin-top: 15px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: white;
+
+  color: #222;
+
+  font-size: 15px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  touch-action: manipulation;
+
+  user-select: none;
+  -webkit-user-select: none;
+
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:active {
+  transform: scale(0.94);
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .content {
+    width: 88%;
+
+    padding: 25px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  #score {
+    top: 15px;
+    right: 20px;
+
+    font-size: 2.2em;
+  }
+
+  button {
+    padding: 13px 24px;
+
+    font-size: 14px;
+  }
+}
